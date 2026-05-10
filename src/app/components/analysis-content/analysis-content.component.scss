@@ -1,0 +1,125 @@
+.analysyis-parent-div {
+  div.title-div {
+    color: #626262;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  div.content-div {
+    color: #262626;
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
+
+  .content-div2 {
+    .response-accuracy {
+      box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2);
+      border-radius: 4px;
+      background-color: #fff;
+      padding: 1rem;
+      width: 50%;
+      height: 16vh;
+      position: relative;
+
+      .timer-content {
+        font-size: 1.2rem;
+        margin-left: 5px;
+        font-weight: 700;
+      }
+    }
+
+    div.position-content {
+      position: absolute;
+      top: 5rem;
+      left: 6.5rem;
+      font-size: 1.2rem !important;
+    }
+
+    div.border-div1 {
+      border-top: 1px solid #626262;
+      width: 40%;
+      height: 12px;
+      margin-top: 5px;
+    }
+
+    div.border-div2 {
+      border-top: 1px solid #626262;
+      width: 25%;
+      height: 12px;
+      margin-top: 5px;
+    }
+
+    div.border-div3 {
+      border-top: 1px solid #626262;
+      width: 28%;
+      height: 12px;
+      margin-top: 5px;
+    }
+  }
+
+  .content-div3 {
+    .sentimental-analysis {
+      box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2);
+      border-radius: 4px;
+      background-color: #fff;
+      height: 30vh;
+
+      #chart {
+        max-width: calc(100vw - 10rem);
+      }
+
+      .content-div-table {
+        margin: 0.8rem;
+        height: 22vh;
+        background-color: #FCFCFC;
+        border: 1px solid #E7E7E7;
+        border-radius: 6px;
+        overflow: auto;
+
+        div.name {
+          span {
+            color: #424242;
+            font-size: 13px;
+            font-weight: 500;
+          }
+        }
+
+        div.date-time-div {
+          color: #424242;
+          font-size: 12px;
+          font-weight: 400;
+        }
+
+        div.status-div {
+          .cancelled {
+            background-color: #FCE5E5;
+            border: 1px solid #FDAFA8;
+            color: #666;
+            font-size: 12px;
+            padding: 5px 8px;
+            border-radius: 110px;
+          }
+
+          .scheduled {
+            background-color: #E6FCE5;
+            border: 1px solid #E6FCE5;
+            color: #666;
+            font-size: 12px;
+            padding: 5px 8px;
+            border-radius: 110px;
+
+          }
+
+          .rescheduled {
+            background-color: #E5ECFC;
+            border: 1px solid #7D98C0;
+            color: #666;
+            font-size: 12px;
+            padding: 5px 8px;
+            border-radius: 110px;
+          }
+        }
+      }
+    }
+  }
+}

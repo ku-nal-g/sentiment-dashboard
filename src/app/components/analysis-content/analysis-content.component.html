@@ -1,0 +1,92 @@
+<div class="analysyis-parent-div">
+
+  <!-- content2 -->
+
+  <div class="content-div2 d-flex justify-content-between">
+    <!-- <div class="response-accuracy">
+      <div class="title-div">Response Accuracy Rate</div>
+      <div class="border-div1"></div>
+      <div class="content-div d-flex align-items-end">
+        <img src="assets/timer.png" class="img-fluid">
+        <span class="timer-content">{{accuracyArray[0]}}</span>
+      </div>
+    </div> -->
+    <div class="response-accuracy">
+      <div class="title-div">Bot response time</div>
+      <div class="border-div2"></div>
+      <div class="content-div d-flex align-items-end mt-2">
+        <img src="assets/clock.png" class="img-fluid">
+        <span class="ms-2 timer-content">{{responseTime[0]}}</span>
+      </div>
+    </div>
+    <div class="response-accuracy ms-2">
+      <div class="title-div">Speech Rate:</div>
+      <div class="border-div3"></div>
+      <div class="content-div mt-2">
+        <span class="timer-content">{{speechRate}}</span> <br>
+        <img src="assets/slider.png" class="img-fluid">
+      </div>
+    </div>
+  </div>
+
+  <!-- content 3 -->
+  <div class="content-div3 mt-2">
+    <div class="sentimental-analysis">
+      <div class="title-div py-2 px-2" style="border-bottom: 1px solid #eee;">Sentiment Analysis</div>
+      <div class="content-div">
+        <!--The content below is only a placeholder and can be replaced.-->
+        <div id="chart">
+          <apx-chart [series]="chartOptions.series!" [chart]="chartOptions.chart!" [xaxis]="chartOptions.xaxis!"
+            [stroke]="chartOptions.stroke!" [tooltip]="chartOptions.tooltip!" [dataLabels]="chartOptions.dataLabels!"
+            [legend]="chartOptions.legend!" [markers]="chartOptions.markers!" [grid]="chartOptions.grid!"
+            [yaxis]="chartOptions.yaxis!" [title]="chartOptions.title!"></apx-chart>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- content 4 -->
+  <div class="content-div3 mt-2 d-flex w-100">
+    <div class="sentimental-analysis w-50">
+      <div class="title-div py-2 px-2" style="border-bottom: 1px solid #eee;">Keywords</div>
+      <div class="content-div py-2 px-2">
+        <angular-d3-cloud
+        [data]="wordCloudData"
+        [width]="400"
+        [height]="170"
+        [padding]="5"
+        [fontSizeMapper]="wordCloudFontSize"
+        font="arial"
+        [rotate]="0"
+        [autoFill]="true"
+        [animations]="true"
+      ></angular-d3-cloud>
+      </div>
+    </div>
+    <div class="sentimental-analysis w-50 ms-2">
+      <div class="title-div py-2 px-2" style="border-bottom: 1px solid #eee;">Call Actions</div>
+      <div class="content-div-table py-2 px-2">
+        <div *ngFor="let data of bookingHistory;let i = index" class="card-box mb-2 d-flex justify-content-between">
+          <div class="details-div d-flex">
+            <div class="image-div d-flex align-items-center">
+              <img width="30" loading="lazy" [src]="data.profile_pic" class="img-fluid">
+            </div>
+            <div class="name-div ms-2">
+              <div class="name">
+                <span>{{data.name}}</span>
+              </div>
+              <div class="date-time-div">
+                <span>{{data.date}}</span>
+                <span class="ms-2">{{data.time}}</span>
+              </div>
+            </div>
+          </div>
+          <div class="status-div d-flex align-items-center">
+            <span [ngClass]="getStatusClass(data.status)">{{data.status | titlecase}}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,44 @@
+<div class="parent-div">
+  <section class="header-section">
+    <app-header></app-header>
+  </section>
+
+  <div class="body-data">
+    <section class="header-content d-flex justify-content-between">
+      <div class="content1 d-flex align-items-center">
+        <div class="title-div">Call ID :</div>
+        <div class="content-div ms-2">#12345</div>
+      </div>
+      <div class="content2 d-flex align-items-center">
+        <div class="title-div">Caller ID :</div>
+        <div class="content-div ms-2">#12345</div>
+      </div>
+      <div class="content3 d-flex align-items-center">
+        <div class="title-div">Caller Name :</div>
+        <div class="content-div ms-2">Abhishek Aggarwal</div>
+      </div>
+      <div class="content4 d-flex align-items-center">
+        <div class="title-div">Date :</div>
+        <div class="content-div ms-2">{{date | date :'dd/mm/YYYY'}}</div>
+      </div>
+      <div class="content5 d-flex align-items-center">
+        <div class="title-div">Call time :</div>
+        <div class="content-div ms-2">03:22pm</div>
+      </div>
+      <div class="content6 d-flex align-items-center">
+        <button class="details">Customer Details</button>
+      </div>
+    </section>
+
+    <section class="body-content d-flex mt-3">
+      <section class="transcript">
+        <app-transcript></app-transcript>
+      </section>
+
+      <section class="analysyis-part ms-3">
+        <app-analysis-content></app-analysis-content>
+      </section>
+    </section>
+
+  </div>
+</div>

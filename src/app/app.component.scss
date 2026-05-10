@@ -1,0 +1,51 @@
+.parent-div {
+  height: 100vh;
+
+  .header-content {
+    padding: 0.5rem 0.8rem;
+    background-color: #F6F9FF;
+    border-radius: 4px;
+
+    div.title-div{
+      color: #8D99B0;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    div.content-div{
+      color: #262626;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    button.details {
+      border: none !important;
+      outline: none;
+      background-color: #fff;
+      border: 1px solid #000 !important;
+      color: #262626;
+      padding: 0.5rem 0.8rem;
+      font-size: 0.9rem;
+      border-radius: 4px;
+    }
+  }
+
+  .body-data {
+    padding: 4.5rem 1rem 0rem 1rem;
+    background-color: #fbfbfb;
+    height: 100vh;
+  }
+
+  .body-content {
+    section.transcript {
+      width: 45%;
+      box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2);
+      border-radius: 4px;
+      // padding: 1rem 2rem;
+      background-color: #fff;
+    }
+
+    section.analysyis-part {
+      width: 55%;
+    }
+  }
+}

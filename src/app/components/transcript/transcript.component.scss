@@ -1,0 +1,79 @@
+.transcript-main-div {
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  color: #fff;
+
+  .title-div {
+    background-color: #103874;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    padding: 0.6rem 0.8rem;
+
+    p {
+      font-size: 1rem;
+      font-weight: 600;
+      margin: 0;
+    }
+  }
+
+  .chat-content-div {
+    height: 68vh;
+    overflow: scroll;
+    border: 1px solid;
+
+    div.user-query-parent {
+      padding: 0rem 1.5rem;
+    }
+
+    div.user-query-div {
+      background-color: #F6F9FF;
+      color: #6A6A6A;
+      border: 1px solid #D6D6D6;
+      border-top-left-radius: 6px;
+      border-top-right-radius: 6px;
+      border-bottom-right-radius: 6px;
+      width: 70%;
+      padding: 1rem;
+      font-size: 14px;
+    }
+
+    div.bot-response {
+      color: #6A6A6A;
+      border: 1px solid #D6D6D6;
+      border-top-left-radius: 6px;
+      border-top-right-radius: 6px;
+      border-bottom-left-radius: 6px;
+      padding: 1rem;
+      width: 70%;
+      font-size: 14px;
+    }
+
+    div.user-avatar {
+      background-color: #7B9DD0;
+      color: #fff;
+      width: 35px;
+      height: 35px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50%;
+      padding: 11px;
+      font-size: 12px;
+    }
+    div.bot-avatar {
+      background-color: #D2E0F4;
+      color: #7B9DD0;
+      width: 35px;
+      height: 35px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50%;
+      padding: 11px;
+      font-size: 12px;
+    }
+    div.bot-response-parent{
+      padding: 0rem 1.5rem;
+    }
+  }
+}
